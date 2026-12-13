@@ -40,13 +40,13 @@ Eight stages: Frame, Panels, Collectors, Power Core, Containment, Shield Lattice
 
 ## It keeps working while you don't
 
-Your factory keeps earning while the game is closed, for up to eight hours.
+Your factory keeps earning while the game is closed, for up to four hours. The Long Night skill adds more.
 
 <img src="img/away.gif" alt="The Welcome back dialog" width="800">
 
 ## Install
 
-Download the latest build from the [Releases](https://github.com/xxalex3xx97/starforge-releases/releases/latest) page and run it. No installer, Windows 10 / 11. The game checks for updates on its own. The build is unsigned, so Windows SmartScreen may warn on first run: choose *More info*, then *Run anyway*.
+Download the exe from the [Releases](https://github.com/xxalex3xx97/starforge-releases/releases/latest) page and run it. The current download is the demo build. No installer, Windows 10 / 11. The game checks for updates on its own. The build is unsigned, so Windows SmartScreen may warn on first run: choose *More info*, then *Run anyway*.
 
 Source is private.
 
