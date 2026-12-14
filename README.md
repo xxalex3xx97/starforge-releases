@@ -4,11 +4,11 @@
 <p align="center"><img src="img/factory.gif" alt="Ore moving along belts through miners, smelters, assemblers and a shipyard" width="800"></p>
 
 <p align="center">
-  <a href="https://github.com/xxalex3xx97/starforge-releases/releases/download/v0.4.3/Starforge-demo-0.4.3-windows.zip"><b>Download for Windows</b></a>
+  <a href="https://github.com/xxalex3xx97/starforge-releases/releases/latest/download/Starforge-demo-windows.zip"><b>Download for Windows</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/xxalex3xx97/starforge-releases/releases/download/v0.4.3/Starforge-demo-0.4.3-macos.zip"><b>Download for Mac</b></a>
+  <a href="https://github.com/xxalex3xx97/starforge-releases/releases/latest/download/Starforge-demo-macos.zip"><b>Download for Mac</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/xxalex3xx97/starforge-releases/releases/download/v0.4.3/Starforge-demo-0.4.3-linux-x86_64.tar.gz"><b>Download for Linux</b></a>
+  <a href="https://github.com/xxalex3xx97/starforge-releases/releases/latest/download/Starforge-demo-linux-x86_64.tar.gz"><b>Download for Linux</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/xxalex3xx97/starforge-releases/releases">All releases</a>
   &nbsp;·&nbsp;
@@ -52,9 +52,9 @@ Your factory keeps earning while the game is closed, for up to four hours. The L
 
 The current download is the demo build. No installer. The game checks for updates on its own and installs them the next time you start it. The builds are unsigned, so your system may warn on first run.
 
-- **Windows 10 / 11**: [download the zip](https://github.com/xxalex3xx97/starforge-releases/releases/download/v0.4.3/Starforge-demo-0.4.3-windows.zip), unzip and run `starforge-demo.exe`. If SmartScreen warns, choose *More info*, then *Run anyway*.
-- **Mac (Intel and Apple Silicon)**: [download the zip](https://github.com/xxalex3xx97/starforge-releases/releases/download/v0.4.3/Starforge-demo-0.4.3-macos.zip), unzip and move the app to Applications. Right-click it and choose *Open* once.
-- **Linux (x86_64)**: [download the tar.gz](https://github.com/xxalex3xx97/starforge-releases/releases/download/v0.4.3/Starforge-demo-0.4.3-linux-x86_64.tar.gz), extract and run `./starforge`. Needs ALSA, X11 and OpenGL libraries (Ubuntu: `sudo apt install libasound2 libx11-6 libxi6 libgl1`).
+- **Windows 10 / 11**: [download the zip](https://github.com/xxalex3xx97/starforge-releases/releases/latest/download/Starforge-demo-windows.zip), unzip and run `starforge-demo.exe`. If SmartScreen warns, choose *More info*, then *Run anyway*.
+- **Mac (Intel and Apple Silicon)**: [download the zip](https://github.com/xxalex3xx97/starforge-releases/releases/latest/download/Starforge-demo-macos.zip), unzip and move the app to Applications. Right-click it and choose *Open* once.
+- **Linux (x86_64)**: [download the tar.gz](https://github.com/xxalex3xx97/starforge-releases/releases/latest/download/Starforge-demo-linux-x86_64.tar.gz), extract and run `./starforge`. Needs ALSA, X11 and OpenGL libraries (Ubuntu: `sudo apt install libasound2 libx11-6 libxi6 libgl1`).
 
 All files and older versions are on the [Releases](https://github.com/xxalex3xx97/starforge-releases/releases/latest) page.
 
